@@ -1,0 +1,22 @@
+{
+  "leaks": 0,
+  "test_r2": 1.0,
+  "joins_per_sec": 50115.81452075669,
+  "materializations_per_sec": 29395.553912570747,
+  "latency_us": {
+    "1": [
+      15.25,
+      16.74
+    ],
+    "80": [
+      422.54999999999995,
+      504.235
+    ]
+  },
+  "skew": 0,
+  "recovered": true,
+  "freshness": 3,
+  "missing": 0.012345679012345678,
+  "peak_ram": 123961344,
+  "bytes": 397312
+}
